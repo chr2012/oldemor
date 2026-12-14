@@ -43,7 +43,8 @@ nav.toc{max-width:1040px;margin:clamp(24px,3vw,36px) auto 0}
 .toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .toc a{display:inline-block;padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font:15px/1.3 "Source Sans 3",system-ui,sans-serif}
 .toc a:hover,.toc a:focus-visible{background:rgba(255,255,255,.24)}
-main{max-width:40rem;margin:0 auto;padding-top:clamp(28px,4vw,48px);padding-bottom:40px}
+main.gut,section.clips.gut{--col:42rem;padding-left:max(calc((100% - var(--col))/2),5vw,18px,env(safe-area-inset-left,0px));padding-right:max(calc((100% - var(--col))/2),5vw,18px,env(safe-area-inset-right,0px))}
+main{margin:0 auto;padding-top:clamp(28px,4vw,48px);padding-bottom:40px}
 h2{font:650 clamp(26px,3.2vw,32px)/1.15 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:2.2em 0 .6em;padding-top:14px;border-top:3px solid var(--vio);scroll-margin-top:20px}
 main>h2:first-child{margin-top:0}
 p{margin:0 0 1.05em}
@@ -58,7 +59,7 @@ p.note{font-style:italic;color:var(--soft);font-size:17px}
 .say.on{background:linear-gradient(90deg,var(--vio) var(--p,0%),color-mix(in srgb,var(--vio) 78%,var(--bg)) var(--p,0%));color:var(--vio-ink)}
 figure.photo{margin:1.6em 0;padding:0}
 figure.photo img{display:block;width:100%;height:auto;border-radius:6px}
-section.clips{max-width:40rem;margin:0 auto;padding-bottom:40px}
+section.clips{margin:0 auto;padding-bottom:40px}
 .clips h2{margin-top:1.2em}
 .clips p{color:var(--soft);font-size:17px}
 .clips ul{list-style:none;margin:0;padding:0}
@@ -68,7 +69,7 @@ section.clips{max-width:40rem;margin:0 auto;padding-bottom:40px}
 .row .tt{flex:1}
 .row.on{border-color:var(--sun);box-shadow:inset 0 0 0 1px var(--sun)}
 footer{border-top:1px solid var(--line);color:var(--soft);font:15px/1.6 "Source Sans 3",system-ui,sans-serif;padding-top:24px;padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
-footer .in{max-width:40rem;margin:0 auto}
+footer .in{max-width:42rem;margin:0 auto}
 footer p{margin:0 0 8px}
 .mini{position:fixed;left:0;right:0;bottom:0;background:var(--band);color:var(--bandink);padding:10px max(5vw,14px) calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:14px;font:15px/1.3 "Source Sans 3",system-ui,sans-serif;transform:translateY(110%);transition:transform .25s ease;z-index:10}
 .mini.show{transform:none}
@@ -79,7 +80,10 @@ footer p{margin:0 0 8px}
 .mini .bar{height:6px;border-radius:3px;background:rgba(255,255,255,.25);cursor:pointer;position:relative}
 .mini .bar i{position:absolute;left:0;top:0;bottom:0;width:var(--p,0%);background:var(--sun);border-radius:3px}
 .mini .tm{font-variant-numeric:tabular-nums;color:#d9ccf6;white-space:nowrap}
-@media(max-width:720px){.top .in{grid-template-columns:minmax(0,1fr)}.print{max-width:260px}body{font-size:18px}.mini .tm{display:none}}
+@media(min-width:1280px){body{font-size:20px}main.gut,section.clips.gut{--col:44rem}}
+@media(max-width:720px){.top .in{grid-template-columns:minmax(0,1fr);gap:22px}.print{width:min(220px,62vw);padding:9px 9px 32px}.print figcaption{font-size:14px;bottom:8px}body{font-size:18px}.toc a{font-size:14px;padding:5px 11px}.mini .tm{display:none}}
+@media(max-width:420px){body{font-size:17.5px}h2{font-size:25px}}
+@media(pointer:coarse){.say{padding:6px 14px 6px 11px;margin:2px}.row{min-height:48px}.mini button.x{width:44px;height:44px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mini{transition:none}}
 </style>
 </head>
