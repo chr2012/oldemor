@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Oldemors historie</title>
+<meta name="description" content="Signe Muusmann Willeckes livshistorie, fortalt ud fra telefonsamtaler i 2011, med hendes egen stemme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday and tender: a family keepsake to read and listen to
+   IDEA a printed family memoir with her voice tucked in beside the words
+   PICTURE her portrait as a mounted album print in the opening band
+   COLOUR violet from her blouse leads, warm yellow marks the clip playing
+   TYPE Fraunces headings, Source Serif 4 for reading, Source Sans 3 for controls
+   LAYOUT violet band with print and title, then one comfortable reading column; on phones everything stacks */
+:root{color-scheme:light dark;
+--bg:light-dark(#fdfcff,#15111c);
+--ink:light-dark(#231b30,#efe9f7);
+--soft:light-dark(#5f566d,#b9afcb);
+--band:light-dark(#3b2766,#261a40);
+--bandink:#f6f1ff;
+--vio:light-dark(#5a3f97,#c1abf0);
+--vio-ink:light-dark(#ffffff,#1b1328);
+--tint:light-dark(#efe9f8,#2a2138);
+--line:light-dark(#e6e0ee,#352b45);
+--sun:#f2c14e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.68 "Source Serif 4",Georgia,serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.gut{padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+header.top{background:var(--band);color:var(--bandink);padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,5vw,64px));padding-bottom:clamp(28px,4vw,48px)}
+.top .in{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.print{margin:0;background:#fff;padding:12px 12px 40px;transform:rotate(-1.5deg);box-shadow:0 3px 0 rgba(0,0,0,.25);position:relative}
+.print img{display:block;width:100%;height:auto;aspect-ratio:928/1152;object-fit:cover}
+.print figcaption{position:absolute;left:0;right:0;bottom:10px;text-align:center;font:500 15px/1.2 Fraunces,Georgia,serif;color:#3b2766;padding:0 8px}
+h1{font:650 clamp(42px,6.5vw,68px)/1.02 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0 0 8px}
+.dates{font:600 16px/1.4 "Source Sans 3",system-ui,sans-serif;color:#d9ccf6;margin:0 0 22px}
+.hook{font-style:italic;font-size:clamp(18px,2vw,21px);line-height:1.6;max-width:32em;margin:0;color:#efe8ff}
+nav.toc{max-width:1040px;margin:clamp(24px,3vw,36px) auto 0}
+.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.toc a{display:inline-block;padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font:15px/1.3 "Source Sans 3",system-ui,sans-serif}
+.toc a:hover,.toc a:focus-visible{background:rgba(255,255,255,.24)}
+main{max-width:40rem;margin:0 auto;padding-top:clamp(28px,4vw,48px);padding-bottom:40px}
+h2{font:650 clamp(26px,3.2vw,32px)/1.15 Fraunces,Georgia,serif;letter-spacing:-.01em;margin:2.2em 0 .6em;padding-top:14px;border-top:3px solid var(--vio);scroll-margin-top:20px}
+main>h2:first-child{margin-top:0}
+p{margin:0 0 1.05em}
+p.note{font-style:italic;color:var(--soft);font-size:17px}
+.say{display:inline-flex;align-items:center;gap:7px;vertical-align:1px;margin:0 2px;padding:2px 12px 2px 9px;border:0;border-radius:999px;background:var(--tint);color:var(--vio);font:600 15px/1.6 "Source Sans 3",system-ui,sans-serif;cursor:pointer;white-space:nowrap;position:relative;overflow:hidden}
+.say:hover{filter:brightness(.97)}
+.say:focus-visible,.row:focus-visible,.mini button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.say .d,.row .d{font-weight:400;opacity:.8;font-variant-numeric:tabular-nums}
+.say.demo{cursor:default}
+.ic{width:0;height:0;border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.on .ic{width:9px;height:11px;border:0;border-left:3px solid currentColor;border-right:3px solid currentColor}
+.say.on{background:linear-gradient(90deg,var(--vio) var(--p,0%),color-mix(in srgb,var(--vio) 78%,var(--bg)) var(--p,0%));color:var(--vio-ink)}
+figure.photo{margin:1.6em 0;padding:0}
+figure.photo img{display:block;width:100%;height:auto;border-radius:6px}
+section.clips{max-width:40rem;margin:0 auto;padding-bottom:40px}
+.clips h2{margin-top:1.2em}
+.clips p{color:var(--soft);font-size:17px}
+.clips ul{list-style:none;margin:0;padding:0}
+.clips li.grp{font:600 14px/1.3 "Source Sans 3",system-ui,sans-serif;color:var(--soft);margin:20px 0 6px}
+.row{width:100%;display:flex;align-items:center;gap:12px;padding:10px 14px;margin:0 0 6px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink);font:17px/1.35 "Source Sans 3",system-ui,sans-serif;text-align:left;cursor:pointer}
+.row .ic{color:var(--vio);flex:0 0 auto}
+.row .tt{flex:1}
+.row.on{border-color:var(--sun);box-shadow:inset 0 0 0 1px var(--sun)}
+footer{border-top:1px solid var(--line);color:var(--soft);font:15px/1.6 "Source Sans 3",system-ui,sans-serif;padding-top:24px;padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+footer .in{max-width:40rem;margin:0 auto}
+footer p{margin:0 0 8px}
+.mini{position:fixed;left:0;right:0;bottom:0;background:var(--band);color:var(--bandink);padding:10px max(5vw,14px) calc(10px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:14px;font:15px/1.3 "Source Sans 3",system-ui,sans-serif;transform:translateY(110%);transition:transform .25s ease;z-index:10}
+.mini.show{transform:none}
+.mini button{flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#3b2766;display:grid;place-items:center;cursor:pointer}
+.mini button.x{background:transparent;color:#fff;width:36px;height:36px;font-size:22px;line-height:1}
+.mini .mid{flex:1;display:grid;gap:6px}
+.mini .tt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.mini .bar{height:6px;border-radius:3px;background:rgba(255,255,255,.25);cursor:pointer;position:relative}
+.mini .bar i{position:absolute;left:0;top:0;bottom:0;width:var(--p,0%);background:var(--sun);border-radius:3px}
+.mini .tm{font-variant-numeric:tabular-nums;color:#d9ccf6;white-space:nowrap}
+@media(max-width:720px){.top .in{grid-template-columns:minmax(0,1fr)}.print{max-width:260px}body{font-size:18px}.mini .tm{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mini{transition:none}}
+</style>
+</head>
+<body>
+<header class="top gut">
+  <div class="in">
+    <figure class="print"><img src="billeder/signe.jpg" alt="Signe Muusmann Willecke, Oldemor" width="928" height="1152"><figcaption>Oldemor</figcaption></figure>
+    <div>
+      <h1>Oldemors historie</h1>
+      <p class="dates">Signe Muusmann Willecke, Oldemor, 1918–2014</p>
+      <p class="hook">En aften i august 1941, efter lukketid, satte to unge mennesker sig på cyklerne ved kroen i Ravsted og cyklede 38 kilometer i blæst til Løgumkloster. Mens navnene blev skrevet ind i kirkebogen, fik de et glas vin, og så var de gift. Brudens mor anede ingenting. Bruden var Signe, og 70 år senere fortalte hun selv historien.</p>
+    </div>
+  </div>
+  <nav class="toc" aria-label="Kapitler"><ul><li><a href="#om-denne-historie">Om denne historie</a></li><li><a href="#en-gammel-slaegt-fra-ribe-egnen">En gammel slægt fra Ribe-egnen</a></li><li><a href="#barndommen">Barndommen</a></li><li><a href="#ud-at-tjene">Ud at tjene</a></li><li><a href="#kroen-i-ravsted">Kroen i Ravsted</a></li><li><a href="#friedrich-og-det-hemmelige-bryllup">Friedrich og det hemmelige bryllup</a></li><li><a href="#krigsaarene-og-de-foerste-hjem">Krigsårene og de første hjem</a></li><li><a href="#fem-drenge-og-et-liv-med-lidt">Fem drenge og et liv med lidt</a></li><li><a href="#butikken-og-gardinerne">Butikken og gardinerne</a></li><li><a href="#de-sidste-aar-i-tinglev">De sidste år i Tinglev</a></li><li><a href="#efterord">Efterord</a></li><li><a href="#alle-lydklip">Alle lydklip</a></li></ul></nav>
+</header>
+
+<main class="gut">
+<h2 id="om-denne-historie">Om denne historie</h2>
+<p>Signe Muusmann Willecke blev født den 2. maj 1918 i Bække og levede det meste af sit liv i Sønderjylland. Hun tjente på gårde og på en kro, giftede sig med Friedrich, fik fem drenge og drev en butik sammen med ham. I 2011 havde hun 12 børnebørn og 16 oldebørn, og for mange af dem var hun bare Oldemor.</p>
+<p>Hendes liv spændte over næsten hele det 20. århundrede. Da hun blev født i maj 1918, var Første Verdenskrig, den store krig mellem Europas stormagter fra 1914 til 1918, endnu ikke slut. Christian 10. var konge, og danske kvinder havde kun haft stemmeret i tre år. To år senere, i 1920, blev Sønderjylland genforenet med Danmark efter 56 år under tysk herredømme. Som ung tjenestepige oplevede hun krisetiden i 1930'erne, den store økonomiske krise, der bredte sig over hele verden efter børskrakket i New York i 1929. Hun blev gift under besættelsen. Det var de fem år under Anden Verdenskrig, fra den 9. april 1940 til den 5. maj 1945, hvor Tyskland havde besat Danmark, og der var tyske soldater overalt i landet. De to ældste drenge blev født under krigen, og i årene efter kom der tre til.</p>
+<p>Fremskridtene var lige så store. Som barn blev hun hentet i hestevogn, tøjet blev vasket i hånden, og kun de færreste havde telefon. Radioen kom til Danmark, da hun var en lille pige. Senere så hun supermarkederne, bilerne og fjernsynet vinde frem, og vaskemaskinen afløste vaskebrættet. Hun var 51 år, da de første mennesker gik på Månen, og hun nåede at se computere, internettet og mobiltelefoner blive hverdag for børnebørnene.</p>
+<p>Det er en historie om hårdt arbejde og om at få meget ud af lidt, men også om sang, kærlighed og en stor familie.</p>
+<p>I 2011, da hun var 93, fortalte hun om sit liv i otte lange telefonsamtaler, som blev optaget. Denne historie er skrevet ud fra de samtaler. Hvor hun selv siger det bedst, står hendes egne ord i anførselstegn, så tæt på det, hun sagde, som optagelserne tillader.</p>
+<p>Optagelserne er på sønderjysk og ikke altid lette at høre, så enkelte detaljer kan være lidt skæve. Ret dem endelig, hvis du ved bedre.</p>
+<p>Hvor du ser knappen <span class="say demo" aria-hidden="true"><span class="ic"></span>Hør Signe</span>, kan du trykke og høre hende fortælle det med sine egne ord. Alle klippene er også samlet sidst på siden.</p>
+<h2 id="en-gammel-slaegt-fra-ribe-egnen">En gammel slægt fra Ribe-egnen</h2>
+<p>Om navnet Muusmann sagde Signe: »Det er jo en helt gammel slægt.« Slægten kom fra egnen omkring Ribe, og navnet var hendes mors.</p>
+<p>Hendes morfar, Johan Paulsen Muusmann, blev født i 1862 på Birkeleff i Vodder Sogn, ikke langt fra Ribe, men hans mor døde ved fødslen eller kort efter, og der var flere børn i forvejen. På en gård i nærheden boede to søstre og en bror, som ikke havde nogen børn selv, og de tog den lille dreng til sig. »Det var jo som i dag, de adopterer,« sagde Signe. Han voksede op hos dem og overtog senere gården efter dem. <button class="say" type="button" data-clip="morfar" aria-label="Hør Signe: Hvor slægten kom fra"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:58</span></button></p>
+<p>Vodder ligger syd for Kongeåen, og fra 1864 til 1920 hørte egnen under Tyskland, fordi Danmark havde tabt krigen mod Preussen og Østrig i 1864. Bække, hvor Signe senere blev født, lå et stykke nord for den gamle grænse. Sådan var det i mange sønderjyske familier: grænsen gik tæt forbi, og de danske og de tyske levede side om side.</p>
+<p>På den gård blev Signes mor, Esther Marie, født den 7. juni 1891 som en af ti søskende. Hendes mor hed Anne Kirstine Marie Gehlert. Hun blev gift med Åge Ebbe Edelbert Schmidt, som også var født i 1891, og den 2. maj 1918 fik de deres første barn i Bække: Signe Muusmann Schmidt. »Det var stadig første verdenskrig,« sagde hun, »og den sluttede der.«</p>
+<p>Da Signe var knap to år, i 1920, stemte Nordslesvig sig hjem til Danmark ved folkeafstemningen, hvor folk efter Tysklands nederlag i Første Verdenskrig selv måtte stemme om, hvilket land de ville høre til, og Vodder blev dansk igen. Familien kom til at bo tæt på morfarens gård i Vodder Sogn, og det var der, Signe voksede op.</p>
+<h2 id="barndommen">Barndommen</h2>
+<p>Signe var den ældste af fem søskende, og hun var bedsteforældrenes allerførste barnebarn. Familien boede kun et lille stykke fra bedsteforældrenes gård, og når børnene skulle derhen, kom bedstefar og hentede dem med en lille hvid hest og en lille vogn, der kunne rumme fire. Hun elskede at sove derovre, for om morgenen kom bedstemor ind med en kop kaffe på en bakke, før de stod op. <button class="say" type="button" data-clip="hest" aria-label="Hør Signe: Bedstefars lille hvide hest"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:52</span></button></p>
+<p>Fordi hun var den første af børnebørnene, kom hun altid med, når mostrene og onklerne kom hjem til gården. Så kunne hun passe de små, mens de voksne snakkede. Hendes egen mor var »sådan en streng én«, fortalte hun, men morens søskende var festlige, og når familien var samlet, blev der sunget. »Vi sang så meget«, danske sange og sønderjyske sange fra sangbogen. En af onklerne fra Tønder sad med sangbogen lige op foran sig og sang og sang, helt til det sidste. Den yngste moster boede i Ansager og blev 104 år.</p>
+<p>Der var ikke meget legetøj. Hun legede i sandbunken og havde en dukke med glasøjne, som gik i stykker og senere fik nyt tøj. Juleaften var de syv om bordet, og moren delte én appelsin ud på en lille tallerken, så hver fik omkring halvanden båd. Dengang var en appelsin en sjælden luksus, som man kun fik til jul. <button class="say" type="button" data-clip="appelsin" aria-label="Hør Signe: Én appelsin til fem børn"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:24</span></button></p>
+<p>Det var en barndom uden meget af det, børn i dag tager for givet. Men det, hun huskede bedst, var ikke det, der manglede. Det var bedstefars lille hvide hest, kaffen på sengen og sangen, når familien var samlet.</p>
+<p>Der var også sorg i den store familie i de år, da Signe var blevet voksen. I 1938 fik man trillinger på gården, og de tre små døde. Året efter løb en lille pige, der lige var begyndt i skole, ud i kartoffelmarken med et stykke bolsje til sin søster, og hesten foran tromlen, en tung valse til at jævne jorden, løb løbsk. Hun overlevede ikke. »Det glemmer man aldrig,« sagde Signe over 70 år senere.</p>
+<h2 id="ud-at-tjene">Ud at tjene</h2>
+<p>Den 2. oktober 1932, som 14-årig, blev Signe konfirmeret i Vodder Kirke, og så var barndommen forbi. Dengang sluttede skolen for de fleste børn på landet, når de var 14, og så skulle de ud at arbejde. Hun fik en cykel, men ikke en ny: »Jeg fik ikke engang en ny.« Om skolen huskede hun mest den gamle lærer, der »ikke var meget lærer«.</p>
+<p>Sådan var det for de fleste piger på landet i 1930'erne. Efter konfirmationen var man gammel nok til at tjene sit eget brød, og en plads som tjenestepige på en gård var det almindelige: man flyttede hjemmefra, boede hos familien på gården og fik kost og logi ud over lønnen. Det var krisetid, og der var ikke mange penge, hverken hjemme eller på gårdene.</p>
+<p>Den første plads gav 50 kroner for et halvt år. Til november, på skiftedagen, hvor tjenestefolk flyttede plads, kom hun til et nyt sted 12 km hjemmefra, og her fik hun 300 kroner for et helt års arbejde. »Det var ikke engang en krone om dagen.« <button class="say" type="button" data-clip="tjene" aria-label="Hør Signe: 300 kroner for et helt år"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:39</span></button> Arbejdsdagen gik fra klokken 6 morgen til klokken 6 aften, og om sommeren endnu tidligere. Når det var vaskedag, stod hun med vasketøjet i hånden i to dage, for der var ingen vaskemaskine. Hun vaskede også for karlene, gårdens unge mandlige medhjælpere.</p>
+<p>Hendes kammer var lille og uden vand, med en lille lampe og et skænk, hun havde med hjemmefra. Madrassen var en sæk med halm, og efter hver høst fik hun ny halm i: »Ny madras hvert år.«</p>
+<p>Penge var der ikke mange af. En tynd sommerkjole kostede 9 kroner, omtrent halvanden uges løn, og før Signe købte den, skrev hun hjem og spurgte sin mor, om hun måtte. Det måtte hun godt.</p>
+<p>Selv med sin egen løn spurgte hun altså sin mor først. Det siger noget om tiden, og om den strenge mor, hun fortalte om.</p>
+<p>Lønnen var ikke kun hendes egen. Af den betalte hendes far en forsikring for hende, og 60 kroner blev lagt til side til hendes udstyr, det hun skulle have med, når hun engang blev gift. Moren strikkede en sweater og lange strømper til hende. Året efter blev hun tilbudt 400 kroner. Det var noget af det sidste, hun fortalte om i den sidste samtale. »Det kan de slet ikke forstå i dag,« sagde hun. »Men sådan var det jo.«</p>
+<p>Senere holdt hun i tre måneder hus for en familie med to små drenge. Da det var overstået, ville hun have ferie, og hun rejste til sin moster i Tønder. Det blev en kort ferie.</p>
+<h2 id="kroen-i-ravsted">Kroen i Ravsted</h2>
+<p>Signe var kun lige kommet til Tønder, da telefonen ringede på caféen nedenunder, hvor mosteren boede. Dengang havde almindelige mennesker ikke telefon. Det var hendes bror, der arbejdede hos en snedker i Ravsted og spiste sine måltider på kroen. Kroens pige var holdt op, og hvis kroen ikke fandt en ny, måtte han finde et andet sted at spise. Han vidste, at hans søster lige var blevet ledig. <button class="say" type="button" data-clip="telefon" aria-label="Hør Signe: Telefonen på caféen"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:53</span></button></p>
+<p>Så Signe cyklede de 24 kilometer fra Tønder for at se stedet. Det var både kro og købmandsforretning, altså både værtshus og landhandel, og lønnen var 100 kroner om måneden. Før havde hun højst fået 60, så hun sagde ja. Hun cyklede tilbage til Tønder og købte en sort kjole, for den skulle hun have på, når hun serverede for gæsterne. <button class="say" type="button" data-clip="cykel" aria-label="Hør Signe: 24 kilometer for at se kroen"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:42</span></button> I august 1940 pakkede hun sit tøj og cyklede til Ravsted. Danmark havde været besat af Tyskland siden april.</p>
+<p>På kroen var der ingen fritid. Arbejdet begyndte tidligt om morgenen og sluttede sent, og hun var kun hjemme tre gange det første år.</p>
+<p>Kroen var byens samlingssted. Om morgenen kom karlene ind i skænkestuen, og når der var fest, var der travlt til langt ud på natten. Her fik Signe erfaring med at servere, ekspedere og holde mange bolde i luften på én gang, og det fik hun brug for resten af livet.</p>
+<p>En af de gange var til jul. En fiskebil fra Esbjerg, der kørte gennem Ravsted, gav hende et lift et stykke af vejen. De sidste 8 kilometer gik hun i dyb sne, i silkestrømper og med en stor kasse julegaver. <button class="say" type="button" data-clip="sne" aria-label="Hør Signe: Juleturen i sneen"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:53</span></button> Der kørte ingen biler, og ingen kunne ringe hjem og sige, at hun var på vej. Da hun endelig kom ind ad døren, gned moren hendes ben, og hun fik varmedunke og varm kaffe og blev lagt på sofaen. Anden juledag om eftermiddagen måtte hun af sted igen, i bælgmørke, for under besættelsen måtte der ikke være lys på vejene, så fjendtlige fly ikke skulle kunne finde vej efter lysene. Hendes far og mor var nervøse.</p>
+<p>»Det har været hårdt,« sagde hun. <button class="say" type="button" data-clip="haardt" aria-label="Hør Signe: Det har været hårdt"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:32</span></button></p>
+<h2 id="friedrich-og-det-hemmelige-bryllup">Friedrich og det hemmelige bryllup</h2>
+<p>På kroen i Ravsted arbejdede også en ung mand ved navn Friedrich Møller Willecke, født den 28. marts 1917 i Uge ved Tinglev. Han passede forretningen for den samme mand, der ejede kroen, og de to unge havde værelser ved siden af hinanden.</p>
+<p>Friedrichs far, Hermann Willecke, var kommet som soldat til egnen uden for Tinglev omkring Første Verdenskrig, dengang egnen hørte til Tyskland, og var blevet boende. Familien havde et tysk navn, Willecke, og det var ikke helt ligetil så kort efter en krig. »Man skulle passe på,« sagde Signe.</p>
+<p>I Sønderjylland var det ikke usædvanligt, at dansk og tysk blandede sig i samme familie. Men under besættelsen var et tysk efternavn noget, folk lagde mærke til, for mange danskere så skævt til alt, hvad der var tysk.</p>
+<p>Om aftenen gik de to en tur, og nogle gange blev de stående udenfor lidt for længe. Den gamle kromand, der var omkring 60, gik ikke i seng, før de var gået hver til sit. Ingen vidste, at de var kærester.</p>
+<p>Hvorfor blev hun kæreste med ham? Svaret var enkelt: »Fordi vi elskede hinanden.« Og hun tilføjede: »Vi passer også godt nok sammen. Vi har aldrig haft et problem.« <button class="say" type="button" data-clip="elskede" aria-label="Hør Signe: Fordi vi elskede hinanden"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:47</span></button></p>
+<p>De blev gift den 17. august 1941, da hun var 23 og han 24. En aften efter lukketid cyklede de 38 kilometer, i blæst, og hun var ved at være træt, da de kom ind gennem Løgumkloster by. De bankede på og ringede på, og mens navnene blev skrevet ind i kirkebogen, fik de et glas vin. <button class="say" type="button" data-clip="bryllup" aria-label="Hør Signe: Det hemmelige bryllup"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:56</span></button></p>
+<p>Derhjemme vidste ingen noget. »Der havde vi gjort noget, vi ikke måtte. Hun vidste det ikke,« sagde Signe om sin mor. <button class="say" type="button" data-clip="mor" aria-label="Hør Signe: Hun vidste det ikke"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:49</span></button> Moren anede uråd, fordi Signe havde sendt et kort, og da de kom hjem, fik de skældud, selvom de var voksne mennesker på 23 og 24. Bagefter holdt de en lille fest med kun de nærmeste. Vin kunne man ikke købe under krigen, men Friedrichs far skaffede to flasker. Spiritus var der ingen af. Halvtreds år senere, i 1991, holdt de guldbryllup.</p>
+<figure class="photo"><img src="billeder/guldbryllup.jpg" alt="Signe og Friedrich" loading="lazy" width="1252" height="832"></figure>
+<p>Det var en stille begyndelse på et ægteskab, der skulle vare i mere end 55 år.</p>
+<h2 id="krigsaarene-og-de-foerste-hjem">Krigsårene og de første hjem</h2>
+<p>Deres første hjem var en lejlighed, der var »så lille«: et soveværelse, et køkken og en stue på 9 kvadratmeter. Det var under mørklægningen, hvor alle vinduer skulle dækkes til, så man skulle være hjemme klokken 10 om aftenen, og politiet gik rundt i gaderne. Telefon havde de ikke. <button class="say" type="button" data-clip="hjem" aria-label="Hør Signe: Det første hjem"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:53</span></button> Friedrich tjente 150 kroner om måneden. I køkkenet stod en divan, to stole og en barnestol, og det var der, de sad om aftenen.</p>
+<p>Manfred kom den 28. september 1941, Norbert den 25. september 1943 og Kurt den 28. september 1945. Da Kurt kom, »nummer 3«, steg lønnen til 250 kroner. Alt var rationeret, og man fik mærker hver måned, små kuponer, som man skulle aflevere i butikken sammen med pengene, når man købte for eksempel smør, sukker og tøj, men med et barn under et år var der et ekstra point. For at få bleer skulle Signe have en blanket fra sognerådsformanden, der var en slags borgmester for sognet, og så måtte hun få 12 bleer af tyndt gaze. Engangsbleer fandtes ikke, så stofbleerne blev vasket og brugt igen og igen. Det første babytøj syede hun i hånden af Friedrichs gamle lange undertrøjer.</p>
+<p>Kaffe var der ingen af, kun erstatningskaffe, lavet af ristet korn og cikorie. Men så tog de tvebakker, tørre og sprøde brødskiver, blødte dem op i mælk, stegte dem i smør, til de var brune på begge sider, og strøede sukker over. Til det drak de et glas vin. »Det var det eneste, vi kunne holde gilde med.« <button class="say" type="button" data-clip="tvebakker" aria-label="Hør Signe: Tvebakker og et glas vin"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:45</span></button> En dag kom Friedrich hjem fra sin mor med en lille bitte radio, og så kunne de høre musik og høre, hvordan det gik med krigen, søndag morgen.</p>
+<p>Sådan var hverdagen for mange unge familier under besættelsen: små boliger, rationeringsmærker og erstatningsvarer. Man lappede, syede om og fandt de små glæder, hvor man kunne.</p>
+<p>Omkring nytår 1945–46, da Kurt var 3–4 måneder gammel, skulle Signe hjem til sine forældre med alle tre drenge. Naboens søn byggede en lille vogn, der gik spidst ud i begge ender, med et låg, der kunne klappes ned. Hjørnerne blev stoppet ud med sutteflasker og tøj. Norbert sad i bunden med Kurt på skødet, Kurt med huen sat fast med en sikkerhedsnål, og Manfred sad foran på cyklen. Så cyklede hun 38 kilometer gennem Løgumkloster, og folk stod på gaden og kiggede efter hende. Hun havde ringet til sin moster, der passede telefoncentralen, hvor alle samtaler dengang blev dirigeret og stillet om med håndkraft, og hendes far kom dem i møde. <button class="say" type="button" data-clip="cykeltur" aria-label="Hør Signe: 38 kilometer med tre drenge"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:50</span></button></p>
+<p>Da krigen sluttede, kom der flygtninge til kroen i Ravsted. En af dem var en tysk sygeplejerske, som havde en gammel spinderok med, et redskab til at spinde uld til garn.</p>
+<p>Flygtningene på kroen var nogle af de mange tusinde tyskere, der var flygtet til Danmark fra øst i krigens sidste måneder. Befrielsen var kommet den 5. maj 1945, da de tyske tropper i Danmark overgav sig, men freden betød ikke, at manglen var forbi. Rationeringen varede ved til først i 1950'erne, og Signe blev ved med at sy, strikke og spare.</p>
+<h2 id="fem-drenge-og-et-liv-med-lidt">Fem drenge og et liv med lidt</h2>
+<p>Efter fire år i lejligheden flyttede familien ind i et hus på 48 kvadratmeter, og der boede de »i alle årene«. I børneværelset stod der en seng i hver side, og der var lige præcis plads til, at Signe kunne stå i den ene seng for at nå vinduet og lufte ud. Der var ikke indlagt vand, så rent vand blev båret op i spande og snavset vand ned igen. Der var ingen vask i køkkenet, kun en kokosmåtte på gulvet, og stuen blev varmet op med koks og briketter. Den 13. august 1947 kom Heinz, og ti år senere, den 16. oktober 1957, kom den yngste, Hermann Aage. Nu var familien på syv.</p>
+<p>Vaskedagen var et sejt træk. Når Friedrich kom hjem og kunne passe drengene, gik Signe i gang og vaskede til klokken 12 om natten. Tøjet kogte natten over, og klokken 4 stod hun op og vaskede videre. <button class="say" type="button" data-clip="vask" aria-label="Hør Signe: Vaskedagen"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:53</span></button> Det tog to dage, og hun vaskede på vaskebræt, et riflet bræt, som tøjet blev skrubbet mod i en balje, i syv år. »I ved slet ikke, hvor godt I har det.«</p>
+<p>Tøj kunne de ikke købe, så Signe syede det. Friedrichs gamle habit blev sprættet op, vasket, presset og syet sammen igen til drengene. Da den ene skulle konfirmeres, fik han også en omsyet habit, for nyt tøj var der ikke råd til. »Vi var så stolte af ham,« sagde Signe. Strømper og underbukser var hjemmestrikkede, og tøjet gik i arv fra dreng til dreng. Drengene gik i livstykker, en slags undertrøje, med knapper og lange strømper med strømpeholdere. En dame gav hende sin mands gamle uniform, og den syede Signe om til en fin jakke med lysegrå knapper, to og to, og en snor rundt om. Siden gav en nabo hende også sin mands gamle postfrakke. Stofrester fra en fabrik var en god julegave, for dem kunne hun sy børnetøj af. »Jeg tror, vi var lige så tilfredse dengang, som de er i dag,« sagde hun. »Jeg tror endda, glæden var måske større dengang.« <button class="say" type="button" data-clip="glaede" aria-label="Hør Signe: Glæden var større dengang"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:49</span></button></p>
+<p>Maden kom mest fra haven: kartofler, grønsager og kål. Hjemme hos Signes forældre slagtede man en gris om året. Køleskab og fryser fandtes ikke, så kødet skulle saltes og røges for at kunne holde. Flæsket lå seks-syv uger i saltlage, blev røget og hængt op under stråtaget, pakket ind i et lagen, og når der skulle bruges noget, gik man op og skar et stykke af. »Det smagte anderledes,« sagde Signe. Senere fik de plads i et fælles frysehus, og en jul fik Friedrich en gris i julegave fra arbejdet. Af hovedet og tungen lavede de sylte, et pålæg af kogt svinekød i gelé, og leverpostejen kom i små bakker i fryseren, så der var lun postej til morgenmad om søndagen.</p>
+<p>En jul fik drengene hver en legetøjsbil. Signe gemte den ene, da de var lagt i seng, og pakkede den ind igen næste jul. Drengen trak den op, så den kørte rundt, og sagde: »Den har jeg set før.« <button class="say" type="button" data-clip="legetoej" aria-label="Hør Signe: Den har jeg set før"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:59</span></button></p>
+<p>For at tjene lidt ekstra serverede Signe og Friedrich begge ved festerne på kroen, fra klokken 7 om aftenen til halv fem om morgenen, inklusive al rengøringen bagefter. Det gav 100 kroner for dem begge. »Prøv at tænke på, hvad vi fik for vores arbejde.« <button class="say" type="button" data-clip="fest" aria-label="Hør Signe: 100 kroner for en hel nat"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:51</span></button> Hundredkronesedlerne kom i sparebøssen og måtte ikke bruges. Når den var fuld, kørte hun til banken i Tønder med pengene. Friedrich arbejdede i forretningen i 17 år, og til sidst tjente han 600 kroner om måneden.</p>
+<p>Da drengene blev store, kom de i lære. En af dem fik læreplads 24 kilometer mod nord og kørte frem og tilbage på knallert, og det blev lange dage. Hermann, den yngste, kom i lære hos en tømmerhandel i Tønder, og fordi han talte tysk, fik han siden arbejde med eksport til Tyskland. Når en af sønnerne havde været hjemme på orlov fra militæret, hvor de unge mænd aftjente deres værnepligt, og kørte tilbage klokken fire om natten, lå der om mandagen et kort i postkassen om, at han var kommet godt frem. Signe var tit nervøs, når de kørte i mørket om vinteren.</p>
+<p>Det var et liv med lidt, men ikke et fattigt liv. Signe var stolt af det, de klarede sammen, og af de fem drenge, der kom godt i vej.</p>
+<h2 id="butikken-og-gardinerne">Butikken og gardinerne</h2>
+<p>Alle hundredkronesedlerne i sparebøssen blev til en drøm, der gik i opfyldelse. Den dag, Signe og Friedrich købte deres egen butik, havde de sparet 18.000 kroner op, svarende til to og et halvt års løn for Friedrich, nok til at købe varelageret.</p>
+<p>Dengang havde næsten hver landsby sin egen købmand. Købmanden kendte sine kunder, og butikken var et sted, hvor man mødtes og hørte nyt.</p>
+<p>Det var en butik med alt til husholdningen. Intet var færdigpakket, så Signe måtte lære at fylde varerne i poser og lukke dem rigtigt, og kaffen blev malet efter ønske. Friedrich kørte rundt i landsbyerne med en bestillingsbog, pakkede varerne derhjemme og leverede dem onsdag eftermiddag. Nogle kunder betalte med æg.</p>
+<p>Bønderne handlede på konto, altså på kredit. Alt blev skrevet ned i kontrabogen, og så betalte de én gang om året, når høsten var i hus. Butikken var i virkeligheden bøndernes bank. Kun lønmodtagerne, som lægen og postbudet, betalte den første i hver måned. »Prøv at tænke sådan noget i dag,« sagde Signe. »Der kan du ikke få noget, uden du har penge i hånden.« Mange år senere sagde nogle af de gamle kunder til Signe: »Hvordan har vi egentlig behandlet jer? I skulle jo vente et helt år på pengene.« Signe svarede: »Men vi havde jo heller ingen penge. Vi var fattige.« <button class="say" type="button" data-clip="bank" aria-label="Hør Signe: Bøndernes bank"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:59</span></button></p>
+<p>Signe fandt sin egen niche: gardiner. Hun tog mål hos kunderne, klippede og syede om aftenen, mens de andre så fjernsyn, og hængte gardinerne op bagefter. <button class="say" type="button" data-clip="gardiner" aria-label="Hør Signe: Gardinerne"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:47</span></button> For at kunne køre ud til kunderne tog hun kørekort som 46-årig, på køreskole i Tønder. Hun dumpede tre gange på baglænskørslen, selvom hun »kunne så fint bakke«, men så lykkedes det. <button class="say" type="button" data-clip="koerekort" aria-label="Hør Signe: Kørekort som 46-årig"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:47</span></button> Familien havde en lille rød Fiat og butikkens store varevogn med klapsæder, hvor hele familien kunne være, og hun tog gerne soldater med, når de gik langs vejen, nogle gange to-tre ad gangen.</p>
+<p>Hun tog for lidt for arbejdet, for der var konkurrence. »Men vi klarede os jo.« Hun elskede at hænge nye gardiner op, for folk blev så glade. En dame kørte omkring 50 kilometer ad en grusvej for at bestille gardiner til to stuer, fordi hun havde set Signes gardiner hos bilforhandleren. Og mange år efter, at butikken lukkede, sandsynligvis i 1980, mødte Signe en tidligere kunde, hvis gardiner stadig hang lige så fint som den dag, de kom op. »Det er dejligt at høre.« <button class="say" type="button" data-clip="endnu" aria-label="Hør Signe: Gardinerne hang der endnu"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:50</span></button></p>
+<p>Da butikken lukkede, var tiden ved at løbe fra de små landhandlere. Supermarkederne kom, og kunderne kørte til byen i deres egne biler. »Dengang var der ikke mange, der havde bil,« sagde Signe. »I dag har de to, tre, fire stykker.«</p>
+<p>Havde det så været det værd, og ville hun gøre det hele igen? »Ja.«</p>
+<h2 id="de-sidste-aar-i-tinglev">De sidste år i Tinglev</h2>
+<p>Friedrich døde den 2. februar 1997 og blev begravet ved Ravsted Kirke. De sidste mange år boede Signe alene i Tinglev. Da samtalerne blev optaget i 2011, var hun 93 og holdt stadig fast i sine vaner. Hun gik en tur hver dag, så længe hun kunne, cyklede på motionscyklen i et af værelserne og var i seng klokken 10 hver aften. Hun så helst naturfilm i fjernsynet og læste. Om vinteren satte hun sig foran en lyslampe, for »de sparepærer, vi har i dag, de er jo ikke en skid«. Hver morgen klokken 8.10 ringede nogen for at høre, om hun var okay.</p>
+<p>Hun var tit ensom, »møj ensom«, som hun sagde på sønderjysk. Naboerne var 86, 90 og 94, og kun én af dem kiggede ind, når hun havde været til kortspil eller kaffe. Når der var mange mennesker, kunne hun ikke følge med i snakken, og i byen kunne hun ikke længere kende folk. Hun mindedes en anden tid: »Dengang var vi næsten ens, og så holdt vi sammen. I dag kender vi ikke hinanden.« Og hun tilføjede om de unge: »Den generation, der er nu, er ikke kommet til at opleve det, som vi har oplevet.« <button class="say" type="button" data-clip="generation" aria-label="Hør Signe: Den generation, der er nu"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:42</span></button></p>
+<p>Men familien var hendes stolthed. Til fødselsdage, påske og pinse kunne de godt være 10–12 samlet. »Der er altid nogen, der har tid.« <button class="say" type="button" data-clip="tid" aria-label="Hør Signe: Der er altid nogen, der har tid"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:37</span></button> Hun var stolt af sine fem drenge: »De er alle gode, og alle børnebørnene er gode.« Julen gik på skift mellem sønnerne, men julen 2011 ville hun helst holde hjemme. Der var for meget med pakker og børn, og hun ville gerne være i seng klokken ti.</p>
+<p>Engang ved en fest fortalte hun nogle damer, at hun havde 5 børn, 12 børnebørn og 16 oldebørn. »Nej, hvor forfærdeligt,« sagde en af dem. »Det er dejligt,« svarede Signe. Så sagde en anden dame, der selv havde mistet en lille dreng på fem år: »Ved du, hvor rig du er?« <button class="say" type="button" data-clip="rig" aria-label="Hør Signe: Ved du, hvor rig du er?"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:57</span></button></p>
+<p>Signe døde den 9. juli 2014 i Tinglev, 96 år gammel. Den 15. juli blev hun begravet ved Ravsted Kirke, i byen hvor hun som 22-årig kom til kroen og mødte Friedrich.</p>
+<p>Hun nåede at opleve næsten et helt århundrede, fra bedstefars hestevogn til et land, hvor alle havde bil og telefon i lommen, selv om hun aldrig selv fik en mobiltelefon. Efter sig efterlod hun en stor familie med børn, børnebørn og en voksende flok oldebørn.</p>
+<h2 id="efterord">Efterord: hvorfor samtalerne blev optaget</h2>
+<p>Da Christian gik i skole i København, boede han tre år hos sin mormor. Om aftenen, når han kom hjem, og hun havde lavet mad, sad de og snakkede, og hun fortalte om alt det, hun havde oplevet. Men ingen af de historier blev optaget, og det har han savnet siden.</p>
+<p>Med Oldemor skulle det være anderledes. Familien boede i USA, så samtalerne foregik i telefonen over Atlanten, hvor de blev optaget. Otte gange i 2011, fra april til lige før jul, ringede han hende op, og det blev til næsten tre timers samtaler. Han tænkte på Christina, Kasper og Camilla. Måske havde de ikke lyst til at høre det lige nu, men en dag ville de spørge: »Hvordan var det så?« Børn tror jo, at det altid har været sådan, at man bare kan køre ned og købe det, man mangler.</p>
+<p>I den sidste samtale sagde Signe: »Christian, det var en stor oplevelse at snakke med dig.« <button class="say" type="button" data-clip="oplevelse" aria-label="Hør Signe: En stor oplevelse"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:50</span></button> Hun undrede sig over, at hun kunne huske det gamle så godt, når hun ikke kunne huske, hvad der skete i går. »Det gamle sætter sig fast.« Hun ville også gerne vide, hvad han skulle bruge optagelserne til: »Gør du noget ud af det?« Denne historie er svaret.</p>
+<p>Den sidste optagelse slutter, som de bedste samtaler gør: »Og så tak for at snakke … og god jul!« <button class="say" type="button" data-clip="godjul" aria-label="Hør Signe: Og god jul!"><span class="ic" aria-hidden="true"></span>Hør Signe<span class="d">0:29</span></button></p>
+<p class="note">Skrevet i december 2026 ud fra optagelserne »Samtale med Signe« fra 2011. Optagelserne og en fuld transskription ligger i Google Drive.</p>
+</main>
+
+<section class="clips gut" aria-labelledby="alle-lydklip">
+  <h2 id="alle-lydklip">Alle lydklip</h2>
+  <p>Signes egne ord fra telefonsamtalerne i 2011, i den rækkefølge de kommer i historien.</p>
+  <ul>
+<li class="grp">En gammel slægt fra Ribe-egnen</li>
+<li><button class="row" type="button" data-clip="morfar"><span class="ic" aria-hidden="true"></span><span class="tt">Hvor slægten kom fra</span><span class="d">0:58</span></button></li>
+<li class="grp">Barndommen</li>
+<li><button class="row" type="button" data-clip="hest"><span class="ic" aria-hidden="true"></span><span class="tt">Bedstefars lille hvide hest</span><span class="d">0:52</span></button></li>
+<li><button class="row" type="button" data-clip="appelsin"><span class="ic" aria-hidden="true"></span><span class="tt">Én appelsin til fem børn</span><span class="d">0:24</span></button></li>
+<li class="grp">Ud at tjene</li>
+<li><button class="row" type="button" data-clip="tjene"><span class="ic" aria-hidden="true"></span><span class="tt">300 kroner for et helt år</span><span class="d">0:39</span></button></li>
+<li class="grp">Kroen i Ravsted</li>
+<li><button class="row" type="button" data-clip="telefon"><span class="ic" aria-hidden="true"></span><span class="tt">Telefonen på caféen</span><span class="d">0:53</span></button></li>
+<li><button class="row" type="button" data-clip="cykel"><span class="ic" aria-hidden="true"></span><span class="tt">24 kilometer for at se kroen</span><span class="d">0:42</span></button></li>
+<li><button class="row" type="button" data-clip="sne"><span class="ic" aria-hidden="true"></span><span class="tt">Juleturen i sneen</span><span class="d">0:53</span></button></li>
+<li><button class="row" type="button" data-clip="haardt"><span class="ic" aria-hidden="true"></span><span class="tt">Det har været hårdt</span><span class="d">0:32</span></button></li>
+<li class="grp">Friedrich og det hemmelige bryllup</li>
+<li><button class="row" type="button" data-clip="elskede"><span class="ic" aria-hidden="true"></span><span class="tt">Fordi vi elskede hinanden</span><span class="d">0:47</span></button></li>
+<li><button class="row" type="button" data-clip="bryllup"><span class="ic" aria-hidden="true"></span><span class="tt">Det hemmelige bryllup</span><span class="d">0:56</span></button></li>
+<li><button class="row" type="button" data-clip="mor"><span class="ic" aria-hidden="true"></span><span class="tt">Hun vidste det ikke</span><span class="d">0:49</span></button></li>
+<li class="grp">Krigsårene og de første hjem</li>
+<li><button class="row" type="button" data-clip="hjem"><span class="ic" aria-hidden="true"></span><span class="tt">Det første hjem</span><span class="d">0:53</span></button></li>
+<li><button class="row" type="button" data-clip="tvebakker"><span class="ic" aria-hidden="true"></span><span class="tt">Tvebakker og et glas vin</span><span class="d">0:45</span></button></li>
+<li><button class="row" type="button" data-clip="cykeltur"><span class="ic" aria-hidden="true"></span><span class="tt">38 kilometer med tre drenge</span><span class="d">0:50</span></button></li>
+<li class="grp">Fem drenge og et liv med lidt</li>
+<li><button class="row" type="button" data-clip="vask"><span class="ic" aria-hidden="true"></span><span class="tt">Vaskedagen</span><span class="d">0:53</span></button></li>
+<li><button class="row" type="button" data-clip="glaede"><span class="ic" aria-hidden="true"></span><span class="tt">Glæden var større dengang</span><span class="d">0:49</span></button></li>
+<li><button class="row" type="button" data-clip="legetoej"><span class="ic" aria-hidden="true"></span><span class="tt">Den har jeg set før</span><span class="d">0:59</span></button></li>
+<li><button class="row" type="button" data-clip="fest"><span class="ic" aria-hidden="true"></span><span class="tt">100 kroner for en hel nat</span><span class="d">0:51</span></button></li>
+<li class="grp">Butikken og gardinerne</li>
+<li><button class="row" type="button" data-clip="bank"><span class="ic" aria-hidden="true"></span><span class="tt">Bøndernes bank</span><span class="d">0:59</span></button></li>
+<li><button class="row" type="button" data-clip="gardiner"><span class="ic" aria-hidden="true"></span><span class="tt">Gardinerne</span><span class="d">0:47</span></button></li>
+<li><button class="row" type="button" data-clip="koerekort"><span class="ic" aria-hidden="true"></span><span class="tt">Kørekort som 46-årig</span><span class="d">0:47</span></button></li>
+<li><button class="row" type="button" data-clip="endnu"><span class="ic" aria-hidden="true"></span><span class="tt">Gardinerne hang der endnu</span><span class="d">0:50</span></button></li>
+<li class="grp">De sidste år i Tinglev</li>
+<li><button class="row" type="button" data-clip="generation"><span class="ic" aria-hidden="true"></span><span class="tt">Den generation, der er nu</span><span class="d">0:42</span></button></li>
+<li><button class="row" type="button" data-clip="tid"><span class="ic" aria-hidden="true"></span><span class="tt">Der er altid nogen, der har tid</span><span class="d">0:37</span></button></li>
+<li><button class="row" type="button" data-clip="rig"><span class="ic" aria-hidden="true"></span><span class="tt">Ved du, hvor rig du er?</span><span class="d">0:57</span></button></li>
+<li class="grp">Efterord</li>
+<li><button class="row" type="button" data-clip="oplevelse"><span class="ic" aria-hidden="true"></span><span class="tt">En stor oplevelse</span><span class="d">0:50</span></button></li>
+<li><button class="row" type="button" data-clip="godjul"><span class="ic" aria-hidden="true"></span><span class="tt">Og god jul!</span><span class="d">0:29</span></button></li>
+  </ul>
+</section>
+
+<footer class="gut"><div class="in">
+  <p>Lydklippene er fra telefonsamtaler på sønderjysk og er renset en smule for sus. Ind imellem høres også Christian, der spørger.</p>
+  <p>Siden er lavet til familien og er ikke beregnet til at blive delt offentligt.</p>
+</div></footer>
+
+<div class="mini" id="mini" role="region" aria-label="Afspiller">
+  <button type="button" id="mp" aria-label="Pause"><span class="ic" aria-hidden="true"></span></button>
+  <div class="mid"><div class="tt" id="mt"></div><div class="bar" id="mb" role="slider" aria-label="Position i klippet" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><i></i></div></div>
+  <span class="tm" id="mtm"></span>
+  <button type="button" class="x" id="mx" aria-label="Luk afspilleren">×</button>
+</div>
+
+<script>
+{
+const C={"morfar": {"t": "Hvor slægten kom fra", "d": 57.5}, "hest": {"t": "Bedstefars lille hvide hest", "d": 52.0}, "appelsin": {"t": "Én appelsin til fem børn", "d": 24.4}, "tjene": {"t": "300 kroner for et helt år", "d": 38.6}, "telefon": {"t": "Telefonen på caféen", "d": 53.0}, "cykel": {"t": "24 kilometer for at se kroen", "d": 42.2}, "sne": {"t": "Juleturen i sneen", "d": 52.9}, "haardt": {"t": "Det har været hårdt", "d": 32.2}, "elskede": {"t": "Fordi vi elskede hinanden", "d": 47.2}, "bryllup": {"t": "Det hemmelige bryllup", "d": 56.2}, "mor": {"t": "Hun vidste det ikke", "d": 48.6}, "hjem": {"t": "Det første hjem", "d": 53.4}, "tvebakker": {"t": "Tvebakker og et glas vin", "d": 45.0}, "cykeltur": {"t": "38 kilometer med tre drenge", "d": 50.5}, "vask": {"t": "Vaskedagen", "d": 53.0}, "glaede": {"t": "Glæden var større dengang", "d": 49.4}, "legetoej": {"t": "Den har jeg set før", "d": 59.1}, "fest": {"t": "100 kroner for en hel nat", "d": 51.2}, "bank": {"t": "Bøndernes bank", "d": 59.2}, "gardiner": {"t": "Gardinerne", "d": 46.6}, "koerekort": {"t": "Kørekort som 46-årig", "d": 46.8}, "endnu": {"t": "Gardinerne hang der endnu", "d": 50.2}, "generation": {"t": "Den generation, der er nu", "d": 41.9}, "tid": {"t": "Der er altid nogen, der har tid", "d": 37.3}, "rig": {"t": "Ved du, hvor rig du er?", "d": 57.2}, "oplevelse": {"t": "En stor oplevelse", "d": 50.3}, "godjul": {"t": "Og god jul!", "d": 28.7}};
+const a=new Audio();a.preload="none";
+let cur=null;
+const fmt=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+const mini=document.getElementById("mini"),mp=document.getElementById("mp"),mt=document.getElementById("mt"),mb=document.getElementById("mb"),mtm=document.getElementById("mtm");
+const btns=id=>document.querySelectorAll('[data-clip="'+id+'"]');
+function mark(){
+  const d=a.duration||(cur&&C[cur].d)||1,p=(a.currentTime/d*100).toFixed(1)+"%";
+  document.querySelectorAll(".say.on,.row.on").forEach(b=>{if(b.dataset.clip!==cur||a.paused)b.classList.remove("on")});
+  if(cur&&!a.paused)btns(cur).forEach(b=>{b.classList.add("on");b.style.setProperty("--p",p)});
+  mb.style.setProperty("--p",p);mb.setAttribute("aria-valuenow",Math.round(a.currentTime/d*100));
+  mtm.textContent=fmt(a.currentTime)+" / "+fmt(d);
+  mp.classList.toggle("on",!a.paused);mp.setAttribute("aria-label",a.paused?"Afspil":"Pause");
+}
+function play(id){
+  if(cur===id){a.paused?a.play().catch(()=>{}):a.pause();return}
+  cur=id;a.src="lyd/"+id+".mp3";mt.textContent=C[id].t;mini.classList.add("show");
+  a.play().catch(()=>{});mark();
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-clip]");if(b&&!b.classList.contains("demo"))play(b.dataset.clip)});
+mp.addEventListener("click",()=>{if(cur)a.paused?a.play().catch(()=>{}):a.pause()});
+document.getElementById("mx").addEventListener("click",()=>{a.pause();mini.classList.remove("show");cur=null;mark()});
+mb.addEventListener("click",e=>{const r=mb.getBoundingClientRect();if(a.duration)a.currentTime=(e.clientX-r.left)/r.width*a.duration});
+mb.addEventListener("keydown",e=>{if(e.key==="ArrowRight")a.currentTime+=5;if(e.key==="ArrowLeft")a.currentTime-=5});
+["play","pause","timeupdate","loadedmetadata"].forEach(ev=>a.addEventListener(ev,mark));
+a.addEventListener("ended",()=>{a.currentTime=0;mark()});
+}
+</script>
+</body>
+</html>
